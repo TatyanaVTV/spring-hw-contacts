@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5435/contactsdb
+    username: admin
+    password: admin
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      data-source-properties:
+        charSet: UTF-8
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
